@@ -1,0 +1,3603 @@
+{
+  "DeepSeek": [
+    {
+      "turn": 1,
+      "move": [
+        4,
+        4
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [],
+          "misses": [],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                4,
+                4
+              ],
+              "reason": "Highest coverage value (34) in the heatmap, located in the central region where ships are most likely to be placed due to maximum placement flexibility"
+            },
+            {
+              "cell": [
+                4,
+                5
+              ],
+              "reason": "Tied for highest coverage value (34) adjacent to previous target, covering the dense central region where larger ships are most likely positioned"
+            },
+            {
+              "cell": [
+                5,
+                4
+              ],
+              "reason": "Tied for highest coverage value (34) in the central region, maintaining pressure on the high-probability area for ship placement"
+            },
+            {
+              "cell": [
+                5,
+                5
+              ],
+              "reason": "Tied for highest coverage value (34) completing coverage of the central 2x2 area, optimal for detecting larger remaining ships (carrier, battleship)"
+            },
+            {
+              "cell": [
+                3,
+                4
+              ],
+              "reason": "High coverage value (33) adjacent to central maximum, good for detecting ships that span across the central rows"
+            },
+            {
+              "cell": [
+                4,
+                3
+              ],
+              "reason": "High coverage value (33) adjacent to central maximum, good for detecting ships that span across the central columns"
+            },
+            {
+              "cell": [
+                3,
+                5
+              ],
+              "reason": "High coverage value (33) adjacent to central maximum, maintaining coverage of the dense central region"
+            },
+            {
+              "cell": [
+                5,
+                3
+              ],
+              "reason": "High coverage value (33) adjacent to central maximum, ensuring comprehensive coverage around the highest probability area"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            4,
+            4
+          ],
+          "reason": "Selected the cell with the highest coverage value (34) in the central region where ships are most likely to be placed due to maximum placement flexibility. This provides the best probability of hitting one of the remaining larger ships (carrier, battleship) while maintaining optimal coverage of the game board."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 2,
+      "move": [
+        5,
+        5
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [],
+          "misses": [
+            [
+              4,
+              4
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                5,
+                5
+              ],
+              "reason": "Highest coverage value (34) in the heatmap, representing the most probable location for ship placement based on remaining ship configurations"
+            },
+            {
+              "cell": [
+                5,
+                3
+              ],
+              "reason": "Second highest coverage value (33), located in central region with high probability for multiple ship orientations"
+            },
+            {
+              "cell": [
+                3,
+                5
+              ],
+              "reason": "High coverage value (33) adjacent to the maximum, strong candidate for ship placement in vertical or horizontal alignment"
+            },
+            {
+              "cell": [
+                6,
+                5
+              ],
+              "reason": "High coverage value (33) completing the central vertical column pattern, optimal for targeting remaining larger ships"
+            },
+            {
+              "cell": [
+                3,
+                3
+              ],
+              "reason": "High coverage value (32) in the central quadrant, favorable for ship placement across multiple orientations"
+            },
+            {
+              "cell": [
+                6,
+                3
+              ],
+              "reason": "High coverage value (32) mirroring the pattern on the opposite side of the central maximum"
+            },
+            {
+              "cell": [
+                5,
+                6
+              ],
+              "reason": "High coverage value (33) extending the central horizontal pattern, good for targeting the remaining carrier (5) and battleship (4)"
+            },
+            {
+              "cell": [
+                2,
+                5
+              ],
+              "reason": "High coverage value (31) continuing the central column pattern upward, strategic for vertical ship placements"
+            },
+            {
+              "cell": [
+                7,
+                5
+              ],
+              "reason": "High coverage value (31) continuing the central column pattern downward, maintains pressure on central axis"
+            },
+            {
+              "cell": [
+                4,
+                6
+              ],
+              "reason": "Good coverage value (28) with strategic positioning to intersect multiple potential ship placements from the central high-value cluster"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            5,
+            5
+          ],
+          "reason": "Selected cell (5,5) as it has the highest coverage value (34) in the heatmap and represents the most probable location for ship placement based on remaining ship configurations. This central position is optimal for targeting the remaining larger ships (carrier and battleship) and has not been fired upon yet, unlike the previously fired (4,4) cell."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 3,
+      "move": [
+        3,
+        3
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [],
+          "misses": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                3,
+                3
+              ],
+              "reason": "Highest coverage value (32) in the heatmap, optimal for placing ships of various sizes including the remaining 5-length battleship"
+            },
+            {
+              "cell": [
+                6,
+                3
+              ],
+              "reason": "Second highest coverage value (32), symmetrical to [3,3] position, excellent for large ship placement"
+            },
+            {
+              "cell": [
+                6,
+                6
+              ],
+              "reason": "High coverage value (32) in the lower right quadrant, strategic position for ship placement"
+            },
+            {
+              "cell": [
+                3,
+                6
+              ],
+              "reason": "High coverage value (32) in the upper right quadrant, completing coverage of all high-value positions"
+            },
+            {
+              "cell": [
+                2,
+                3
+              ],
+              "reason": "Very high coverage value (30), adjacent to the highest value cell, good for detecting ship continuity"
+            },
+            {
+              "cell": [
+                3,
+                2
+              ],
+              "reason": "Very high coverage value (30), adjacent to the highest value cell, strategic for horizontal ship detection"
+            },
+            {
+              "cell": [
+                7,
+                2
+              ],
+              "reason": "High coverage value (28), positioned to detect ships that might span multiple quadrants"
+            },
+            {
+              "cell": [
+                2,
+                6
+              ],
+              "reason": "High coverage value (28), strategic position between high-value clusters"
+            },
+            {
+              "cell": [
+                4,
+                7
+              ],
+              "reason": "High coverage value (28) near the center-right, good for detecting medium-sized ships"
+            },
+            {
+              "cell": [
+                5,
+                2
+              ],
+              "reason": "High coverage value (28) near the center-left, balances coverage across the board"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            3,
+            3
+          ],
+          "reason": "Selected (3,3) as it has the highest coverage value (32) in the heatmap and is optimal for detecting ships of various sizes, particularly the remaining 5-length battleship. This position is strategically located to maximize the probability of hitting a ship while avoiding previously fired shots at (4,4) and (5,5), and it is not marked as impossible."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 4,
+      "move": [
+        6,
+        6
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [],
+          "misses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                6,
+                6
+              ],
+              "reason": "Highest coverage value (32) in the heatmap, optimal for locating remaining large ships including the 5-length battleship"
+            },
+            {
+              "cell": [
+                3,
+                6
+              ],
+              "reason": "Second highest coverage value (29) with strong positioning in central columns that can accommodate multiple ship placements"
+            },
+            {
+              "cell": [
+                3,
+                7
+              ],
+              "reason": "Tied second highest coverage value (29) adjacent to other high-value targets, creating a strategic firing pattern"
+            },
+            {
+              "cell": [
+                7,
+                6
+              ],
+              "reason": "High coverage value (30) that complements the central high-value cluster, covering vertical ship placements"
+            },
+            {
+              "cell": [
+                2,
+                6
+              ],
+              "reason": "High coverage value (30) extending the central firing pattern northward, covering potential ship orientations"
+            },
+            {
+              "cell": [
+                5,
+                2
+              ],
+              "reason": "High coverage value (28) in less dense area, providing coverage diversity while maintaining strategic positioning"
+            },
+            {
+              "cell": [
+                6,
+                2
+              ],
+              "reason": "High coverage value (30) on the left side, balancing coverage across the board for the remaining 5, 4, 3, 3, and 2-length ships"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            6,
+            6
+          ],
+          "reason": "Selected cell (6,6) as it has the highest coverage value (32) in the heatmap and is optimal for locating the remaining large ships, particularly the 5-length battleship. This cell is valid (within bounds, not previously fired at, and not in the impossible cells list), and provides the best strategic positioning to maximize hit probability against the largest remaining ship."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 5,
+      "move": [
+        6,
+        2
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [],
+          "misses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                6,
+                2
+              ],
+              "reason": "Highest coverage value (29) in the heatmap, optimal for targeting potential ship placements"
+            },
+            {
+              "cell": [
+                3,
+                7
+              ],
+              "reason": "Second highest coverage value (29) and adjacent to other high-value cells, good for targeting larger ships"
+            },
+            {
+              "cell": [
+                7,
+                3
+              ],
+              "reason": "High coverage value (29) in a dense region, maximizing probability of hitting remaining ships"
+            },
+            {
+              "cell": [
+                2,
+                6
+              ],
+              "reason": "High coverage value (29) with good connectivity to other high-probability areas"
+            },
+            {
+              "cell": [
+                5,
+                2
+              ],
+              "reason": "High coverage value (28) in a strategic position that could accommodate multiple ship sizes"
+            },
+            {
+              "cell": [
+                7,
+                2
+              ],
+              "reason": "High coverage value (28) with strong horizontal and vertical placement opportunities"
+            },
+            {
+              "cell": [
+                2,
+                5
+              ],
+              "reason": "High coverage value (28) in central area with good ship placement flexibility"
+            },
+            {
+              "cell": [
+                7,
+                6
+              ],
+              "reason": "High coverage value (28) that bridges multiple high-probability regions"
+            },
+            {
+              "cell": [
+                5,
+                6
+              ],
+              "reason": "Strategic position with coverage value 28, connecting to other high-value cells"
+            },
+            {
+              "cell": [
+                3,
+                8
+              ],
+              "reason": "High coverage value (26) in a region that can accommodate the remaining carrier (size 5)"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            6,
+            2
+          ],
+          "reason": "Selected cell (6,2) as it has the highest coverage value (29) among all candidates and represents the optimal strategic choice for targeting potential ship placements. This cell maximizes the probability of hitting remaining ships while considering the pattern of previously fired shots and maintaining good coverage of the board."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 6,
+      "move": [
+        3,
+        7
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [],
+          "misses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                3,
+                7
+              ],
+              "reason": "Highest coverage value (29) on the board, optimal for placing ships of remaining lengths [5,4,3,3,2]"
+            },
+            {
+              "cell": [
+                7,
+                3
+              ],
+              "reason": "Second highest coverage value (29) with good positioning for multiple ship placements"
+            },
+            {
+              "cell": [
+                2,
+                6
+              ],
+              "reason": "High coverage value (29) in central area with good connectivity to other high-value cells"
+            },
+            {
+              "cell": [
+                3,
+                8
+              ],
+              "reason": "High coverage value (26) adjacent to highest-value cell, good for ship continuity"
+            },
+            {
+              "cell": [
+                7,
+                7
+              ],
+              "reason": "High coverage value (28) in dense cluster area, suitable for larger ships"
+            },
+            {
+              "cell": [
+                4,
+                7
+              ],
+              "reason": "High coverage value (28) connecting multiple high-value regions"
+            },
+            {
+              "cell": [
+                2,
+                7
+              ],
+              "reason": "High coverage value (28) in central column, optimal for horizontal ship placements"
+            },
+            {
+              "cell": [
+                5,
+                7
+              ],
+              "reason": "High coverage value (24) with good vertical alignment possibilities"
+            },
+            {
+              "cell": [
+                8,
+                3
+              ],
+              "reason": "High coverage value (26) in lower region, diversifying target locations"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26) complementing adjacent high-value cells"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            3,
+            7
+          ],
+          "reason": "Selected cell (3,7) as it has the highest coverage value (29) on the board and is optimal for placing ships of remaining lengths [5,4,3,3,2]. This cell is valid (within bounds, not previously fired at, and not marked as impossible), and its central positioning provides maximum flexibility for hitting any of the remaining ships."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 7,
+      "move": [
+        2,
+        6
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                2,
+                6
+              ],
+              "reason": "Highest coverage value (29) in the heatmap, indicating optimal probability for ship placement"
+            },
+            {
+              "cell": [
+                7,
+                3
+              ],
+              "reason": "Second highest coverage value (29), symmetrical to the top candidate, maximizing hit probability"
+            },
+            {
+              "cell": [
+                2,
+                5
+              ],
+              "reason": "High coverage value (28) adjacent to the peak, good for targeting larger ships"
+            },
+            {
+              "cell": [
+                7,
+                4
+              ],
+              "reason": "High coverage value (28) symmetrical to previous candidate, maintaining balanced approach"
+            },
+            {
+              "cell": [
+                1,
+                5
+              ],
+              "reason": "High coverage value (26) in central region, avoiding known impossible cells"
+            },
+            {
+              "cell": [
+                1,
+                6
+              ],
+              "reason": "High coverage value (26) adjacent to other high-value targets"
+            },
+            {
+              "cell": [
+                8,
+                3
+              ],
+              "reason": "High coverage value (26) in lower section, diversifying targeting strategy"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26) completing coverage of high-probability regions"
+            },
+            {
+              "cell": [
+                4,
+                8
+              ],
+              "reason": "High coverage value (26) on right side, ensuring full board coverage"
+            },
+            {
+              "cell": [
+                2,
+                2
+              ],
+              "reason": "High coverage value (27) in upper left quadrant, maintaining strategic diversity"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            2,
+            6
+          ],
+          "reason": "Selected cell (2,6) as it has the highest coverage value (29) in the heatmap, indicating optimal probability for ship placement. This cell is valid (within board bounds, not in impossible cells list, and not among already fired shots), and represents the best strategic target based on the candidate evaluation."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 8,
+      "move": [
+        7,
+        3
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                7,
+                3
+              ],
+              "reason": "Highest coverage value (29) in the heatmap, optimal for targeting largest remaining ships (5, 4, 3, 3, 2)"
+            },
+            {
+              "cell": [
+                7,
+                7
+              ],
+              "reason": "Second highest coverage value (27), strategically positioned to intersect multiple potential ship placements"
+            },
+            {
+              "cell": [
+                8,
+                3
+              ],
+              "reason": "High coverage value (26) adjacent to the highest value cell, good for following up on potential hits"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26) in a dense cluster of high-probability cells, maximizing hit potential"
+            },
+            {
+              "cell": [
+                5,
+                1
+              ],
+              "reason": "High coverage value (26) in the upper right quadrant, balancing coverage across the board"
+            },
+            {
+              "cell": [
+                4,
+                8
+              ],
+              "reason": "High coverage value (26) in the lower left quadrant, maintaining balanced pressure on all areas"
+            },
+            {
+              "cell": [
+                7,
+                4
+              ],
+              "reason": "High coverage value (28) adjacent to the highest value cell, good for horizontal ship detection"
+            },
+            {
+              "cell": [
+                7,
+                5
+              ],
+              "reason": "High coverage value (24) completing a high-probability horizontal sequence"
+            },
+            {
+              "cell": [
+                1,
+                5
+              ],
+              "reason": "High coverage value (26) in the top half of the board, ensuring full board coverage"
+            },
+            {
+              "cell": [
+                4,
+                1
+              ],
+              "reason": "High coverage value (24) in a less explored region, maintaining strategic pressure"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            7,
+            3
+          ],
+          "reason": "Selected the candidate with the highest coverage value (29) in the heatmap, which is optimal for targeting the largest remaining ships (5, 4, 3, 3, 2). This cell has not been fired upon and is not marked as impossible, making it the strategically superior choice to maximize hit probability."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 9,
+      "move": [
+        1,
+        5
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                1,
+                5
+              ],
+              "reason": "Highest coverage value (26) in the heatmap, optimal for hitting remaining large ships (5, 4, 3, 3, 2)"
+            },
+            {
+              "cell": [
+                4,
+                8
+              ],
+              "reason": "Second highest coverage value (26), strategically positioned to intersect multiple potential ship placements"
+            },
+            {
+              "cell": [
+                5,
+                1
+              ],
+              "reason": "High coverage value (26) in relatively open area, good for detecting larger ship formations"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26) that complements other high-value targets for systematic search"
+            },
+            {
+              "cell": [
+                4,
+                1
+              ],
+              "reason": "High coverage value (24) in less constrained area, avoiding known impossible cells"
+            },
+            {
+              "cell": [
+                1,
+                4
+              ],
+              "reason": "High coverage value (24) that helps cover central board regions efficiently"
+            },
+            {
+              "cell": [
+                8,
+                5
+              ],
+              "reason": "High coverage value (24) positioned to intersect with other high-probability areas"
+            },
+            {
+              "cell": [
+                2,
+                2
+              ],
+              "reason": "High coverage value (26) in central region, though some nearby impossible cells require consideration"
+            },
+            {
+              "cell": [
+                0,
+                5
+              ],
+              "reason": "Good coverage value (22) that extends the search pattern along the board edges"
+            },
+            {
+              "cell": [
+                5,
+                0
+              ],
+              "reason": "Good coverage value (22) on edge position, useful for detecting ships placed along boundaries"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            1,
+            5
+          ],
+          "reason": "Selected from candidate cells with the highest coverage value (26), positioned optimally to intersect potential placements of remaining large ships (sizes 5, 4, 3, 3, 2) while avoiding impossible cells and previously fired shots."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 10,
+      "move": [
+        4,
+        8
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                4,
+                8
+              ],
+              "reason": "Highest coverage value (26) in the heatmap, optimal for placing largest remaining ships (5, 4, 3)"
+            },
+            {
+              "cell": [
+                5,
+                1
+              ],
+              "reason": "Second highest coverage value (26), excellent position for horizontal ship placement with high probability"
+            },
+            {
+              "cell": [
+                4,
+                1
+              ],
+              "reason": "High coverage value (24), adjacent to other high-value cells, good for ship placement"
+            },
+            {
+              "cell": [
+                5,
+                8
+              ],
+              "reason": "High coverage value (24), complements the high-value cluster in the center-right area"
+            },
+            {
+              "cell": [
+                7,
+                7
+              ],
+              "reason": "High coverage value (26), though some surrounding cells are impossible, still valuable for ship placement"
+            },
+            {
+              "cell": [
+                2,
+                2
+              ],
+              "reason": "High coverage value (26), good central position for multiple ship orientations"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26), though surrounded by some impossible cells, still strategically important"
+            },
+            {
+              "cell": [
+                8,
+                7
+              ],
+              "reason": "High coverage value (24), completes coverage of the high-value right-center region"
+            },
+            {
+              "cell": [
+                1,
+                2
+              ],
+              "reason": "High coverage value (21), good for medium-sized ships in the upper center area"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "High coverage value (21), edge position suitable for ships that fit along boundaries"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            4,
+            8
+          ],
+          "reason": "Selected (4,8) as it has the highest coverage value (26) in the heatmap and is optimal for placing the largest remaining ships (sizes 5, 4, 3). This position offers strategic value for both horizontal and vertical ship placements, and it's not among the already fired shots or impossible cells. The high coverage value indicates it intersects with many possible ship placements, maximizing the probability of hitting an enemy vessel."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 11,
+      "move": [
+        5,
+        1
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                5,
+                1
+              ],
+              "reason": "Highest coverage value (26) in the heatmap, indicating optimal probability for ship placement based on remaining ships and board constraints"
+            },
+            {
+              "cell": [
+                7,
+                7
+              ],
+              "reason": "Second highest coverage value (26), strategically positioned to potentially intersect with multiple ship placements"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26) in a region with good potential for accommodating the remaining 5-length ship"
+            },
+            {
+              "cell": [
+                2,
+                2
+              ],
+              "reason": "High coverage value (26) in an area with minimal impossible cells nearby, maximizing hit probability"
+            },
+            {
+              "cell": [
+                1,
+                2
+              ],
+              "reason": "Strong coverage value (21) adjacent to other high-value targets, creating a strategic firing pattern"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "Good coverage value (21) in the top row, important for detecting ships that might be placed along board edges"
+            },
+            {
+              "cell": [
+                4,
+                1
+              ],
+              "reason": "High coverage value (24) that helps maintain pressure on the central-left region of the board"
+            },
+            {
+              "cell": [
+                8,
+                5
+              ],
+              "reason": "High coverage value (24) in a dense cluster of viable cells, increasing chances of hitting larger ships"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            5,
+            1
+          ],
+          "reason": "Selected (5, 1) as it has the highest coverage value (26) among all candidate cells and is strategically positioned to maximize hit probability on remaining ships. This cell is valid (not in impossible cells list and not among already fired shots), and its central-left location provides optimal coverage for detecting ships of various sizes, particularly the remaining 5-length ship."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 12,
+      "move": [
+        2,
+        2
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                2,
+                2
+              ],
+              "reason": "Highest coverage value (26) in the heatmap, optimal for placing largest remaining ships (5, 4, 3)"
+            },
+            {
+              "cell": [
+                7,
+                7
+              ],
+              "reason": "Second highest coverage value (26), symmetrical to [2,2], excellent position for multiple ship orientations"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "High coverage value (26), central position with good horizontal and vertical placement opportunities"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "High coverage value (21) in top row, good for horizontal ship placements of remaining vessels"
+            },
+            {
+              "cell": [
+                4,
+                0
+              ],
+              "reason": "High coverage value (21) in left column, optimal for vertical ship placements"
+            },
+            {
+              "cell": [
+                9,
+                4
+              ],
+              "reason": "High coverage value (22) in bottom row, symmetrical to top row positions"
+            },
+            {
+              "cell": [
+                5,
+                9
+              ],
+              "reason": "High coverage value (21) in right column, symmetrical to left column positions"
+            },
+            {
+              "cell": [
+                1,
+                2
+              ],
+              "reason": "High coverage value (21) adjacent to highest value cell, good for ship extension opportunities"
+            },
+            {
+              "cell": [
+                2,
+                1
+              ],
+              "reason": "High coverage value (21) adjacent to highest value cell, alternative extension direction"
+            },
+            {
+              "cell": [
+                8,
+                5
+              ],
+              "reason": "High coverage value (24) near center, good for medium-sized ship placements"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            2,
+            2
+          ],
+          "reason": "Selected cell (2,2) as it has the highest coverage value (26) in the heatmap and is optimal for placing the largest remaining ships (sizes 5, 4, 3). This central position offers maximum flexibility for multiple ship orientations and has not been fired upon yet. The symmetrical alternative (7,7) was also considered, but (2,2) provides better coverage of the board's upper-left quadrant where fewer shots have been taken."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 13,
+      "move": [
+        7,
+        7
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                7,
+                7
+              ],
+              "reason": "Highest coverage value (26) on the board, optimal for placing largest remaining ships (5, 4, 3)"
+            },
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "Second highest coverage value (26), excellent position for horizontal ship placement with high probability"
+            },
+            {
+              "cell": [
+                8,
+                5
+              ],
+              "reason": "High coverage value (24) adjacent to other high-value cells, good for ship continuity"
+            },
+            {
+              "cell": [
+                8,
+                7
+              ],
+              "reason": "High coverage value (24) in dense cluster of high-probability cells"
+            },
+            {
+              "cell": [
+                9,
+                4
+              ],
+              "reason": "High coverage value (22) with good positioning for vertical ship placement"
+            },
+            {
+              "cell": [
+                9,
+                5
+              ],
+              "reason": "High coverage value (21) completing a strong diagonal pattern of high-probability cells"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "High coverage value (21) on top edge, good for horizontal ship placement"
+            },
+            {
+              "cell": [
+                5,
+                9
+              ],
+              "reason": "High coverage value (21) on right edge, good for vertical ship placement"
+            },
+            {
+              "cell": [
+                7,
+                5
+              ],
+              "reason": "High coverage value (17) connecting multiple high-probability regions"
+            },
+            {
+              "cell": [
+                4,
+                0
+              ],
+              "reason": "High coverage value (21) on left edge, strategic for ship placement along boundary"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            7,
+            7
+          ],
+          "reason": "Selected cell (7,7) as it has the highest coverage value (26) on the board and is optimal for placing the largest remaining ships (sizes 5, 4, 3). This position is in a dense cluster of high-probability cells and hasn't been fired at yet."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 14,
+      "move": [
+        8,
+        4
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                8,
+                4
+              ],
+              "reason": "Second highest coverage value (26) with strategic positioning that could accommodate multiple ship orientations"
+            },
+            {
+              "cell": [
+                9,
+                4
+              ],
+              "reason": "High coverage value (22) adjacent to other high-probability cells, creating a favorable cluster for larger ships"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "High coverage value (21) with clear vertical and horizontal placement opportunities for remaining ships"
+            },
+            {
+              "cell": [
+                8,
+                5
+              ],
+              "reason": "High coverage value (24) that complements the strong cluster in the bottom-right quadrant of the board"
+            },
+            {
+              "cell": [
+                5,
+                9
+              ],
+              "reason": "High coverage value (21) on the edge, which is often favorable for ship placement strategies"
+            },
+            {
+              "cell": [
+                9,
+                5
+              ],
+              "reason": "High coverage value (21) continuing the strong probability pattern in the bottom rows"
+            },
+            {
+              "cell": [
+                0,
+                3
+              ],
+              "reason": "Good coverage value (19) that could serve as an anchor point for the remaining carrier (size 5) or battleship (size 4)"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            8,
+            4
+          ],
+          "reason": "Selected (8,4) as it has the second highest coverage value (26) among candidates and offers strategic positioning that could accommodate multiple ship orientations. This cell is in a high-probability cluster in the bottom-right quadrant, adjacent to other strong candidates like (9,4) and (8,5), making it optimal for potentially hitting larger remaining ships like the carrier (size 5) or battleship (size 4)."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 15,
+      "move": [
+        4,
+        0
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                4,
+                0
+              ],
+              "reason": "Highest coverage value (21) in the heatmap, indicating optimal probability for ship placement based on remaining ship sizes and board constraints"
+            },
+            {
+              "cell": [
+                5,
+                9
+              ],
+              "reason": "Second highest coverage value (21) in symmetrical position, maintaining balanced search pattern across the board"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "High coverage value (21) on the edge, potentially catching ships positioned along boundaries"
+            },
+            {
+              "cell": [
+                9,
+                5
+              ],
+              "reason": "High coverage value (21) in symmetrical position to [0,4], completing balanced targeting strategy"
+            },
+            {
+              "cell": [
+                0,
+                3
+              ],
+              "reason": "High coverage value (19) adjacent to other high-value targets, creating concentrated search area"
+            },
+            {
+              "cell": [
+                3,
+                0
+              ],
+              "reason": "High coverage value (19) on the edge, complementing the high-value targeting pattern"
+            },
+            {
+              "cell": [
+                6,
+                9
+              ],
+              "reason": "High coverage value (19) in symmetrical position, maintaining comprehensive board coverage"
+            },
+            {
+              "cell": [
+                9,
+                6
+              ],
+              "reason": "High coverage value (19) completing the symmetrical targeting pattern across the board"
+            },
+            {
+              "cell": [
+                0,
+                5
+              ],
+              "reason": "Good coverage value (17) that bridges high-value regions while avoiding known impossible cells"
+            },
+            {
+              "cell": [
+                0,
+                6
+              ],
+              "reason": "Good coverage value (17) continuing the pattern of targeting high-probability areas identified by the heatmap"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            4,
+            0
+          ],
+          "reason": "Selected cell (4,0) as it has the highest coverage value (21) in the heatmap, indicating optimal probability for ship placement based on remaining ship sizes and board constraints. This cell is valid (within bounds, not in impossible cells list, and not among already fired shots), and represents the best strategic target according to the coverage analysis."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 17,
+      "move": [
+        5,
+        9
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                5,
+                9
+              ],
+              "reason": "Highest coverage value (21) on the board, located in a dense region with high potential for ship placement"
+            },
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "Second highest coverage value (21), positioned in the top row where ships often align"
+            },
+            {
+              "cell": [
+                9,
+                5
+              ],
+              "reason": "Third highest coverage value (21), in bottom row with good horizontal ship placement potential"
+            },
+            {
+              "cell": [
+                9,
+                6
+              ],
+              "reason": "High coverage value (19) adjacent to another high-value cell, creating a promising cluster"
+            },
+            {
+              "cell": [
+                6,
+                9
+              ],
+              "reason": "High coverage value (19) in rightmost column, good for vertical ship placements"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (17) in corner region, often overlooked but valuable for ship placement"
+            },
+            {
+              "cell": [
+                3,
+                9
+              ],
+              "reason": "High coverage value (17) continuing the promising right-edge pattern"
+            },
+            {
+              "cell": [
+                4,
+                9
+              ],
+              "reason": "High coverage value (17) completing the vertical alignment on the right edge"
+            },
+            {
+              "cell": [
+                8,
+                8
+              ],
+              "reason": "High coverage value (18) in interior position, good for larger ship placements"
+            },
+            {
+              "cell": [
+                0,
+                5
+              ],
+              "reason": "High coverage value (17) in top row, adjacent to other high-value cells"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            5,
+            9
+          ],
+          "reason": "Selected (5,9) as it has the highest coverage value (21) among all candidates and is located in a dense region with high potential for ship placement. This cell is valid (within bounds, not previously fired at, and not marked as impossible), and the right edge of the board appears promising based on the cluster of high-value candidates in that area."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 18,
+      "move": [
+        0,
+        4
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                0,
+                4
+              ],
+              "reason": "Highest coverage value (21) on the board, optimal for placing the largest remaining ship (size 5) in a high-density area"
+            },
+            {
+              "cell": [
+                0,
+                5
+              ],
+              "reason": "High coverage value (17) adjacent to the highest value cell, good for targeting the size 4 ship"
+            },
+            {
+              "cell": [
+                0,
+                6
+              ],
+              "reason": "High coverage value (17) in the top row cluster, suitable for medium-sized ships"
+            },
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "High coverage value (17) continuing the dense cluster along the top edge"
+            },
+            {
+              "cell": [
+                9,
+                5
+              ],
+              "reason": "High coverage value (21) in bottom row, symmetrical to top row high-value positions"
+            },
+            {
+              "cell": [
+                9,
+                6
+              ],
+              "reason": "High coverage value (19) adjacent to highest bottom row cell, good for size 3 ships"
+            },
+            {
+              "cell": [
+                8,
+                8
+              ],
+              "reason": "High coverage value (18) in corner region, optimal for ship placement in constrained areas"
+            },
+            {
+              "cell": [
+                9,
+                2
+              ],
+              "reason": "High coverage value (17) in bottom-left quadrant, avoiding impossible cells"
+            },
+            {
+              "cell": [
+                9,
+                3
+              ],
+              "reason": "High coverage value (17) completing coverage of high-density bottom row"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            0,
+            4
+          ],
+          "reason": "Selected cell (0,4) as it has the highest coverage value (21) and is optimal for placing the largest remaining ship (size 5) in a high-density area. This cell is valid (within bounds, not already fired upon, and not in impossible cells), and targeting the highest coverage position maximizes the probability of hitting one of the remaining ships."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 19,
+      "move": [
+        9,
+        5
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                9,
+                5
+              ],
+              "reason": "Highest coverage value (21) in the heatmap, indicating optimal probability for ship placement based on remaining ships and board constraints"
+            },
+            {
+              "cell": [
+                8,
+                8
+              ],
+              "reason": "Second highest coverage value (18), strategically positioned for potential placement of remaining large ships (5, 4, 3)"
+            },
+            {
+              "cell": [
+                9,
+                6
+              ],
+              "reason": "High coverage value (19) adjacent to the highest value cell, good for targeting potential ship extensions"
+            },
+            {
+              "cell": [
+                9,
+                2
+              ],
+              "reason": "High coverage value (17) with multiple adjacent high-value cells, suitable for horizontal ship placements"
+            },
+            {
+              "cell": [
+                9,
+                3
+              ],
+              "reason": "High coverage value (17) forming part of a dense high-probability cluster in the bottom rows"
+            },
+            {
+              "cell": [
+                9,
+                4
+              ],
+              "reason": "High coverage value (17) completing the high-density region in row 9, optimal for remaining ship placements"
+            },
+            {
+              "cell": [
+                1,
+                8
+              ],
+              "reason": "High coverage value (14) in less dense area, good alternative target away from main cluster"
+            },
+            {
+              "cell": [
+                1,
+                1
+              ],
+              "reason": "High coverage value (13) in upper left quadrant, providing coverage across different board regions"
+            },
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "High coverage value (14) in top-right area, balancing targeting across the board"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (14) in corner position, often used for ship placements in Battleship strategy"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            9,
+            5
+          ],
+          "reason": "Selected cell (9,5) as it has the highest coverage value (21) in the heatmap, indicating optimal probability for ship placement based on remaining ships and board constraints. This cell is valid (within bounds, not in impossible cells list, and not among already fired shots), and its high coverage value suggests it's strategically positioned for targeting potential ship placements, particularly given the cluster of high-value cells in row 9."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 20,
+      "move": [
+        8,
+        8
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                8,
+                8
+              ],
+              "reason": "Highest coverage value (18) on the heatmap, indicating optimal probability for ship placement based on remaining ship sizes and board constraints"
+            },
+            {
+              "cell": [
+                8,
+                1
+              ],
+              "reason": "Second highest coverage value (14) with good strategic positioning for larger ships"
+            },
+            {
+              "cell": [
+                1,
+                8
+              ],
+              "reason": "High coverage value (14) adjacent to other high-value cells, potential for ship continuity"
+            },
+            {
+              "cell": [
+                1,
+                1
+              ],
+              "reason": "High coverage value (13) in relatively clear area with good firing opportunities"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (14) at board edge, often favorable for ship placement"
+            },
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "High coverage value (14) with good connectivity to other potential ship positions"
+            },
+            {
+              "cell": [
+                9,
+                2
+              ],
+              "reason": "High coverage value (14) in area with multiple possible ship orientations"
+            },
+            {
+              "cell": [
+                7,
+                0
+              ],
+              "reason": "High coverage value (14) at corner position, strategic for hunting remaining larger ships"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            8,
+            8
+          ],
+          "reason": "Selected (8,8) as it has the highest coverage value (18) on the heatmap, indicating optimal probability for ship placement based on remaining ship sizes and board constraints. This cell is valid (within board bounds), not in the impossible cells list, and hasn't been fired at previously according to the already fired shots list."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 21,
+      "move": [
+        9,
+        2
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                7,
+                0
+              ],
+              "reason": "Highest coverage value (14) in the heatmap, indicating high probability of ship placement based on remaining ship configurations"
+            },
+            {
+              "cell": [
+                8,
+                1
+              ],
+              "reason": "Second highest coverage value (14) adjacent to another high-value cell, good for potential multi-ship placement"
+            },
+            {
+              "cell": [
+                1,
+                8
+              ],
+              "reason": "High coverage value (14) in relatively open area with multiple placement possibilities for remaining large ships"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (14) at edge of board, favorable for ship placement along boundaries"
+            },
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "High coverage value (14) with good horizontal and vertical placement options for remaining ships"
+            },
+            {
+              "cell": [
+                8,
+                2
+              ],
+              "reason": "High coverage value (11) that connects multiple high-probability areas, strategic for ship continuity"
+            },
+            {
+              "cell": [
+                9,
+                2
+              ],
+              "reason": "High coverage value (14) that could accommodate the remaining carrier (size 5) in vertical orientation"
+            },
+            {
+              "cell": [
+                1,
+                1
+              ],
+              "reason": "High coverage value (13) in central area with good firing lines in multiple directions"
+            },
+            {
+              "cell": [
+                9,
+                1
+              ],
+              "reason": "High coverage value (13) that complements adjacent high-value cells for potential ship clusters"
+            },
+            {
+              "cell": [
+                0,
+                8
+              ],
+              "reason": "High coverage value (13) that could serve as endpoint for horizontal ship placements"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            9,
+            2
+          ],
+          "reason": "Selected cell (9,2) because it has the highest coverage value (14) among candidates and can accommodate the remaining carrier (size 5) in vertical orientation. This position is strategically important as it's at the edge of the board with no adjacent impossible cells, maximizing the probability of hitting a large ship while maintaining flexibility for future shots."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 22,
+      "move": [
+        7,
+        0
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                7,
+                0
+              ],
+              "reason": "Highest coverage value (14) on the board, located in an area with good potential for placing the remaining 5-length ship"
+            },
+            {
+              "cell": [
+                8,
+                1
+              ],
+              "reason": "Second highest coverage value (14), adjacent to another high-value cell, good for larger ship placement"
+            },
+            {
+              "cell": [
+                1,
+                8
+              ],
+              "reason": "High coverage value (14) in relatively open area, away from known impossible cells"
+            },
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "High coverage value (14) with good horizontal ship placement potential"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (14) at board edge, good for vertical ship placement"
+            },
+            {
+              "cell": [
+                8,
+                0
+              ],
+              "reason": "High coverage value (13) adjacent to highest-value cell, good for confirming ship positions"
+            },
+            {
+              "cell": [
+                0,
+                8
+              ],
+              "reason": "High coverage value (13) with good continuation potential for larger ships"
+            },
+            {
+              "cell": [
+                1,
+                7
+              ],
+              "reason": "High coverage value (11) that connects multiple high-value areas"
+            },
+            {
+              "cell": [
+                3,
+                1
+              ],
+              "reason": "High coverage value (13) in relatively unexplored area of the board"
+            },
+            {
+              "cell": [
+                6,
+                9
+              ],
+              "reason": "Moderate coverage value (7) but strategically positioned to test multiple ship placement possibilities"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            7,
+            0
+          ],
+          "reason": "Selected cell (7,0) as it has the highest coverage value (14) and is located in an area with good potential for placing the remaining 5-length ship. This cell is adjacent to other high-value positions and represents an optimal strategic target to maximize the probability of hitting one of the remaining ships, particularly the largest one still unaccounted for."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 23,
+      "move": [
+        1,
+        8
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                1,
+                8
+              ],
+              "reason": "Highest coverage value (14) in heatmap, indicating optimal probability for ship placement based on remaining ships and board constraints"
+            },
+            {
+              "cell": [
+                3,
+                1
+              ],
+              "reason": "Second highest coverage value (13) in heatmap, strong candidate for ship placement with good strategic positioning"
+            },
+            {
+              "cell": [
+                1,
+                1
+              ],
+              "reason": "High coverage value (13) adjacent to other high-value cells, potential for larger ship placement"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (14) in corner position, often favorable for ship placement in endgame scenarios"
+            },
+            {
+              "cell": [
+                8,
+                1
+              ],
+              "reason": "High coverage value (14) with good surrounding probability density for ship continuity"
+            },
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "High coverage value (14) with strategic positioning near board edge"
+            },
+            {
+              "cell": [
+                1,
+                9
+              ],
+              "reason": "High coverage value (13) completing a high-probability cluster in the top-right quadrant"
+            },
+            {
+              "cell": [
+                0,
+                8
+              ],
+              "reason": "High coverage value (13) adjacent to other high-probability targets, good for confirming ship alignments"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            1,
+            8
+          ],
+          "reason": "Selected cell (1,8) as it has the highest coverage value (14) in the heatmap and represents the optimal probability for ship placement based on remaining ships and board constraints. This cell is valid (within board bounds), has not been fired at before, and is not marked as impossible."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 24,
+      "move": [
+        0,
+        7
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              4
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "misses": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "sunk_ships": []
+        },
+        "sunk_ships": [],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                0,
+                7
+              ],
+              "reason": "Highest coverage value (14) in the heatmap, indicating optimal probability for ship placement based on remaining ship sizes and board constraints"
+            },
+            {
+              "cell": [
+                1,
+                1
+              ],
+              "reason": "Second highest coverage value (13) with no impossible constraints, strong candidate for ship placement"
+            },
+            {
+              "cell": [
+                3,
+                1
+              ],
+              "reason": "High coverage value (13) in clear area, good strategic position for larger remaining ships"
+            },
+            {
+              "cell": [
+                2,
+                9
+              ],
+              "reason": "High coverage value (14) with clear surrounding cells, suitable for ship placement"
+            },
+            {
+              "cell": [
+                8,
+                1
+              ],
+              "reason": "High coverage value (14) and positioned well for potential ship alignments given remaining fleet composition"
+            },
+            {
+              "cell": [
+                0,
+                1
+              ],
+              "reason": "High coverage value (12) with good connectivity to other high-value cells for ship continuity"
+            },
+            {
+              "cell": [
+                2,
+                1
+              ],
+              "reason": "High coverage value (12) in relatively clear area, strategic for detecting larger vessels"
+            },
+            {
+              "cell": [
+                1,
+                0
+              ],
+              "reason": "Good coverage value (10) with clear adjacent cells, positioned to intercept ships along the edge"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            0,
+            7
+          ],
+          "reason": "Selected cell (0,7) as it has the highest coverage value (14) among all candidates, indicating optimal probability for ship placement based on remaining ship sizes and board constraints. This cell is valid (not in impossible cells list and not among already fired shots), and its high coverage value suggests it's strategically positioned to hit potential ship placements given the current board state."
+        },
+        "attempts": 1
+      }
+    },
+    {
+      "turn": 82,
+      "move": [
+        9,
+        0
+      ],
+      "reasoning": {
+        "mode": "SEEK",
+        "board_summary": {
+          "hits": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              7
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              9
+            ],
+            [
+              8,
+              3
+            ],
+            [
+              9,
+              3
+            ]
+          ],
+          "misses": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              9
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              4
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              7
+            ],
+            [
+              9,
+              8
+            ]
+          ],
+          "sunk_ships": [
+            "Carrier",
+            "Destroyer"
+          ]
+        },
+        "sunk_ships": [
+          "Carrier",
+          "Destroyer"
+        ],
+        "recommendation": {
+          "candidates": [
+            {
+              "cell": [
+                9,
+                0
+              ],
+              "reason": "Opposite corner to maximize spatial distribution of initial shots"
+            },
+            {
+              "cell": [
+                9,
+                9
+              ],
+              "reason": "Final corner position to complete initial board coverage pattern"
+            },
+            {
+              "cell": [
+                4,
+                5
+              ],
+              "reason": "Adjacent to center for systematic coverage of high-probability regions"
+            }
+          ]
+        },
+        "final_decision": {
+          "cell": [
+            9,
+            0
+          ],
+          "reason": "Selected the opposite corner (9,0) to maximize spatial distribution and complete initial board coverage pattern. This cell is valid (not in the impossible list or already fired shots), and corner positions are strategically important for locating ships that might be positioned along board edges."
+        },
+        "attempts": 1
+      }
+    }
+  ]
+}
